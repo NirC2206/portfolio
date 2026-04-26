@@ -1,0 +1,17 @@
+STEP 1: Initialize Project
+Open terminal in VS Code:
+git init
+git add .
+git commit -m "first commit"
+STEP 2: Create Repo
+1. Go to GitHub
+2. Click New Repository
+3. Copy repo URL
+STEP 3: Push Code
+git remote add origin YOUR_URL
+git branch -M main
+git push -u origin main
+STEP 4: Enable GitHub Pages
+• Go to repo → Settings → Pages
+• Select branch = main
+• Save

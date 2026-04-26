@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Page</title>
+<style>
+body {font-family: Arial; margin:0;}
+header, footer {background:#333; color:#fff; text-align:center; padding:10px;}
+nav {background:#555; text-align:center; padding:10px;}
+nav a {color:white; margin:10px; text-decoration:none;}
+section {padding:30px; text-align:center;}
+#about {background:#f4f4f4;}
+#services {background:#ddd;}
+#contact {background:#ccc;}
+</style>
+</head>
+
+<body>
+
+<header><h1>My Website</h1></header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About</h2>
+<p>Simple HTML & CSS page.</p>
+</section>
+
+<section id="services">
+<h2>Services</h2>
+<p>Design | Development | Support</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: [example@mail.com](mailto:example@mail.com)</p>
+</section>
+
+<footer>© 2026</footer>
+
+</body>
+</html>

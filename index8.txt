@@ -1,0 +1,29 @@
+STEP 0
+Folder → WT_Exp8
+STEP 1: XML
+<?xml version="1.0"?>
+<students>
+<student>
+<name>CJ</name>
+<marks>90</marks>
+</student>
+</students>
+STEP 2: DTD
+<!ELEMENT students (student)>
+<!ELEMENT student (name, marks)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT marks (#PCDATA)>
+STEP 3: XSLT
+<xsl:stylesheet version="1.0"
+xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+<xsl:template match="/">
+<html>
+<body>
+<h2>Students</h2>
+<xsl:for-each select="students/student">
+<p><xsl:value-of select="name"/></p>
+</xsl:for-each>
+</body>
+</html>
+</xsl:template>
+</xsl:stylesheet>

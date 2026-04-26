@@ -1,0 +1,23 @@
+STEP 0
+Folder → WT_Exp6
+STEP 1: HTML
+<!DOCTYPE html>
+<html>
+<body>
+<input id="city" placeholder="Enter city">
+<button onclick="getWeather()">Search</button>
+<p id="output"></p>
+<script src="script.js"></script>
+</body>
+</html>
+STEP 2: JS
+function getWeather() {
+let city = document.getElementById("city").value;
+fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=YOUR_API_KEY`)
+.then(res => res.json())
+.then(data => {
+document.getElementById("output").innerText = data.weather[0].main;
+});
+}
+IMPORTANT
+Replace YOUR_API_KEY

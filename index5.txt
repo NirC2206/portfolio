@@ -1,0 +1,24 @@
+STEP 0
+Folder → WT_Exp5
+
+STEP 1: HTML
+<!DOCTYPE html>
+<html>
+<body>
+<h2 id="question"></h2>
+<button onclick="check('A')">A</button>
+<button onclick="check('B')">B</button>
+<p id="result"></p>
+<script src="script.js"></script>
+</body>
+</html>
+
+STEP 2: JS
+let answer = "A";
+document.getElementById("question").innerText = "What is 2+2? A)4 B)5";
+function check(opt) {
+if(opt === answer)
+document.getElementById("result").innerText = "Correct";
+else
+document.getElementById("result").innerText = "Wrong";
+}

@@ -1,0 +1,46 @@
+STEP 0
+Create folder WT_Exp4 → open in VS Code
+STEP 1: Create Files
+• index.html
+• style.css
+• script.js
+
+STEP 2: HTML
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Photo Gallery</h1>
+<div class="gallery">
+<img src="https://via.placeholder.com/200" onclick="openImage(this)">
+<img src="https://via.placeholder.com/200" onclick="openImage(this)">
+</div>
+<div id="preview">
+<img id="bigImg">
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
+STEP 3: CSS
+.gallery {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 10px;
+}
+.gallery img {
+width: 100%;
+cursor: pointer;
+}
+#preview {
+display: none;
+}
+
+STEP 4: JS
+function openImage(img) {
+document.getElementById("preview").style.display = "block";
+document.getElementById("bigImg").src = img.src;
+}
